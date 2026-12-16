@@ -27,7 +27,7 @@ Update this README to describe:
 - how contributors can get started
 - any important limitations, prerequisites, or support boundaries
 
-### 2. Confirm repository ownership
+### 2. Confirm repository ownership - See [Ownership & Maintainer Succession](https://github.com/dynatrace-oss/Open-Source-Hub/blob/main/docs/governance/maintainer-succession.md)
 Each repository must have:
 - a primary maintainer, DRI, or owning team
 - a documented support model
@@ -46,7 +46,7 @@ At minimum, review:
 
 If the repository has different contribution, security, or support expectations than the organization defaults, add repository-specific versions.
 
-### 4. Confirm licensing
+### 4. Confirm licensing - See [Licensing Guidance](https://github.com/dynatrace-oss/Open-Source-Hub/blob/main/docs/governance/licensing-guidance.md)
 Each repository must include the correct license for its contents. Do not assume the default is always appropriate. Confirm the intended license before publishing. More information on licensing can be found [here](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository).
 
 ### 5. Add or validate baseline automation
@@ -56,7 +56,7 @@ At minimum, the repository should include automation appropriate to its contents
 - dependency update automation
 - any language-specific test or lint workflows needed for the project
 
-### 6. Validate publication readiness
+### 6. Validate publication readiness - See [Publishing Checklist](https://github.com/dynatrace-oss/Open-Source-Hub/blob/main/docs/publishing/publishing-checklist.md)
 Before making a repository public, confirm that:
 - the repository has a clear purpose
 - ownership is defined
@@ -65,7 +65,7 @@ Before making a repository public, confirm that:
 - secrets are not present
 - branch protection and review expectations are in place where needed
 
-## Publication and support expectations
+## Publication and support expectations - See [Support Templates ](https://github.com/dynatrace-oss/Open-Source-Hub/blob/main/docs/templates/support-disclaimers.md)
 
 Repositories in `dynatrace-oss` are not automatically considered commercially supported products.
 
@@ -75,7 +75,7 @@ Example language:
 
 > This project is open source and maintained by Dynatrace contributors. It is not covered by standard Dynatrace commercial support unless explicitly stated otherwise.
 
-## Minimum recommended repository contents
+## Minimum recommended repository contents 
 
 The following should usually be present in each repository:
 
@@ -90,7 +90,7 @@ The following should usually be present in each repository:
 - pull request template
 - baseline CI workflows
 
-## Repository lifecycle
+## Repository lifecycle - See [Repository Lifecycle](https://github.com/dynatrace-oss/Open-Source-Hub/blob/main/docs/governance/repository-lifecycle.md)
 
 Creating a repository is the beginning of a lifecycle, not a one-time setup step. Repository owners are expected to maintain the repository over time, including:
 - keeping ownership information current
@@ -98,7 +98,7 @@ Creating a repository is the beginning of a lifecycle, not a one-time setup step
 - responding to contribution and support signals as appropriate
 - archiving or transferring the repository when it is no longer actively maintained or no longer belongs in the organization
 
-## AI assistant guidance
+## AI assistant guidance 
 
 This repository includes repository-level guidance for AI coding assistants:
 
